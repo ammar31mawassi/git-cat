@@ -1,6 +1,6 @@
 {
   "login": "ammar31mawassi",
-  "collected_at_utc": "2026-12-04T04:35:04.072443+00:00",
+  "collected_at_utc": "2026-12-05T12:16:35.971744+00:00",
   "method": "Primary-language counts over all owned public non-fork repositories with a primary language.",
   "minimum_share": 0.05,
   "maximum_patches": 10,
@@ -15,7 +15,7 @@
     "JavaScript": 4047,
     "TypeScript": 2320
   },
-  "public_repositories": 25,
+  "public_repositories": 26,
   "eligible_repositories": 24,
   "languages": [
     {

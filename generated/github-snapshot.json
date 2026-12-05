@@ -250,6 +250,13 @@
             "name": "Python",
             "color": "#3572A5"
           }
+        },
+        {
+          "databaseId": 1483538967,
+          "name": "Knowledge-base-for-Word-Prediction",
+          "url": "https://github.com/ammar31mawassi/Knowledge-base-for-Word-Prediction",
+          "isFork": false,
+          "primaryLanguage": null
         }
       ],
       "pageInfo": {
@@ -257,5 +264,5 @@
       }
     }
   },
-  "collected_at_utc": "2026-12-04T04:35:04.072443+00:00"
+  "collected_at_utc": "2026-12-05T12:16:35.971744+00:00"
 }
