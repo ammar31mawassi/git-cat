@@ -256,7 +256,10 @@
           "name": "Knowledge-base-for-Word-Prediction",
           "url": "https://github.com/ammar31mawassi/Knowledge-base-for-Word-Prediction",
           "isFork": false,
-          "primaryLanguage": null
+          "primaryLanguage": {
+            "name": "Java",
+            "color": "#b07219"
+          }
         }
       ],
       "pageInfo": {
@@ -264,5 +267,5 @@
       }
     }
   },
-  "collected_at_utc": "2026-12-06T12:13:53.161098+00:00"
+  "collected_at_utc": "2026-12-07T13:51:23.726475+00:00"
 }

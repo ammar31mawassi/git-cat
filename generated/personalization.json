@@ -1,6 +1,6 @@
 {
   "login": "ammar31mawassi",
-  "collected_at_utc": "2026-12-06T12:13:53.161098+00:00",
+  "collected_at_utc": "2026-12-07T13:51:23.726475+00:00",
   "method": "Primary-language counts over all owned public non-fork repositories with a primary language.",
   "minimum_share": 0.05,
   "maximum_patches": 10,
@@ -8,76 +8,76 @@
   "patch_area_rule": "Patch sizes are illustrative; exact shares are shown in the legend.",
   "patch_count": 6,
   "patch_pixels": {
-    "Java": 1531,
-    "Python": 10496,
-    "Assembly": 7730,
-    "C++": 8704,
-    "JavaScript": 4047,
-    "TypeScript": 2320
+    "Assembly": 1523,
+    "Python": 10389,
+    "Java": 8037,
+    "C++": 8615,
+    "JavaScript": 4016,
+    "TypeScript": 2309
   },
   "public_repositories": 26,
-  "eligible_repositories": 24,
+  "eligible_repositories": 25,
   "languages": [
     {
       "name": "Python",
       "count": 6,
-      "share": 0.25,
+      "share": 0.24,
       "color": "#3572A5",
       "color_fallback": false
     },
     {
       "name": "C++",
       "count": 5,
-      "share": 0.20833333333333334,
+      "share": 0.2,
       "color": "#f34b7d",
+      "color_fallback": false
+    },
+    {
+      "name": "Java",
+      "count": 4,
+      "share": 0.16,
+      "color": "#b07219",
       "color_fallback": false
     },
     {
       "name": "Assembly",
       "count": 3,
-      "share": 0.125,
+      "share": 0.12,
       "color": "#6E4C13",
-      "color_fallback": false
-    },
-    {
-      "name": "Java",
-      "count": 3,
-      "share": 0.125,
-      "color": "#b07219",
       "color_fallback": false
     },
     {
       "name": "JavaScript",
       "count": 2,
-      "share": 0.08333333333333333,
+      "share": 0.08,
       "color": "#f1e05a",
       "color_fallback": false
     },
     {
       "name": "TypeScript",
       "count": 2,
-      "share": 0.08333333333333333,
+      "share": 0.08,
       "color": "#3178c6",
       "color_fallback": false
     },
     {
       "name": "C",
       "count": 1,
-      "share": 0.041666666666666664,
+      "share": 0.04,
       "color": "#555555",
       "color_fallback": false
     },
     {
       "name": "HTML",
       "count": 1,
-      "share": 0.041666666666666664,
+      "share": 0.04,
       "color": "#e34c26",
       "color_fallback": false
     },
     {
       "name": "Shell",
       "count": 1,
-      "share": 0.041666666666666664,
+      "share": 0.04,
       "color": "#89e051",
       "color_fallback": false
     }
@@ -86,42 +86,42 @@
     {
       "name": "Python",
       "count": 6,
-      "share": 0.25,
+      "share": 0.24,
       "color": "#3572A5",
       "color_fallback": false
     },
     {
       "name": "C++",
       "count": 5,
-      "share": 0.20833333333333334,
+      "share": 0.2,
       "color": "#f34b7d",
+      "color_fallback": false
+    },
+    {
+      "name": "Java",
+      "count": 4,
+      "share": 0.16,
+      "color": "#b07219",
       "color_fallback": false
     },
     {
       "name": "Assembly",
       "count": 3,
-      "share": 0.125,
+      "share": 0.12,
       "color": "#6E4C13",
-      "color_fallback": false
-    },
-    {
-      "name": "Java",
-      "count": 3,
-      "share": 0.125,
-      "color": "#b07219",
       "color_fallback": false
     },
     {
       "name": "JavaScript",
       "count": 2,
-      "share": 0.08333333333333333,
+      "share": 0.08,
       "color": "#f1e05a",
       "color_fallback": false
     },
     {
       "name": "TypeScript",
       "count": 2,
-      "share": 0.08333333333333333,
+      "share": 0.08,
       "color": "#3178c6",
       "color_fallback": false
     }
@@ -130,21 +130,21 @@
     {
       "name": "C",
       "count": 1,
-      "share": 0.041666666666666664,
+      "share": 0.04,
       "color": "#555555",
       "color_fallback": false
     },
     {
       "name": "HTML",
       "count": 1,
-      "share": 0.041666666666666664,
+      "share": 0.04,
       "color": "#e34c26",
       "color_fallback": false
     },
     {
       "name": "Shell",
       "count": 1,
-      "share": 0.041666666666666664,
+      "share": 0.04,
       "color": "#89e051",
       "color_fallback": false
     }
